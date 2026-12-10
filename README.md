@@ -38,7 +38,8 @@ Pastikan perangkat telah memiliki:
 Clone repository dari GitHub:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/trio-aditya/ajukanapps.git
+
 ```
 
 Masuk ke direktori project:
