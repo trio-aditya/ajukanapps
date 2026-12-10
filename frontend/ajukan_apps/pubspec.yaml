@@ -1,0 +1,50 @@
+name: app_rent
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_native_splash: ^2.4.7
+  google_fonts: ^6.3.2
+  intl: ^0.19.0
+  http: ^1.2.0
+  shared_preferences: ^2.3.2
+  provider: ^6.1.2
+  get: ^4.6.6
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  google_fonts: ^6.3.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/image/logo.png
+    - assets/image/splash.png
+    - assets/image/logo2-white.png
+    - assets/image/user.png
+    - assets/image/banner.png
+    - assets/image/alat/DumTruk.png
+    - assets/image/alat/MesinGilas.png
+    - assets/image/alat/HandStempler.png
+    - assets/image/alat/MotorGrader.png
+    - assets/image/alat/VibatorRoller.png
+    - assets/image/qris.png
+    - assets/image/alat_berat.png
+    - assets/image/notification.png
+    - assets/image/slider.png
+
+flutter_native_splash:
+  color: "#130160"
+  image: assets/image/logo2-white.png
+  android_12:
+    color: "#130160"
+    image: assets/image/logo2-white.png
